@@ -1,0 +1,28 @@
+{
+  "maxItens": 30,
+  "tamanhoResumo": 280,
+  "fontes": [
+    {
+      "nome": "STJ",
+      "url": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
+      "maxItens": 10
+    },
+    {
+      "nome": "STJ · Informativo de Jurisprudência",
+      "url": "https://feeds.feedburner.com/Stj-InformativosDeJurisprudencia",
+      "maxItens": 4
+    },
+    {
+      "nome": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS",
+      "maxItens": 8,
+      "ignorarTitulosIniciadosPor": ["Áudio", "Vídeo", "Foto"],
+      "somenteComPalavras": ["lei", "projeto", "código", "medida provisória", "sanção", "direito", "consumidor", "tribut", "justiça", "judici", "STF", "STJ", "contrato", "processo", "transporte", "herança", "inventário", "imóve"]
+    },
+    {
+      "nome": "Agência Brasil · Justiça",
+      "url": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml",
+      "maxItens": 8
+    }
+  ]
+}
