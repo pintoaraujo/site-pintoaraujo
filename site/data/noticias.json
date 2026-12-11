@@ -1,12 +1,61 @@
 {
-  "atualizadoEm": "2026-12-11T16:26:29.061Z",
+  "atualizadoEm": "2026-12-11T21:58:41.153Z",
   "itens": [
     {
+      "fonte": "STJ",
+      "titulo": "Anuário da Justiça Federal 2026 destaca impactos do filtro de relevância nos tribunais",
+      "resumo": "Anuário da Justiça Federal 2026 destaca impactos do filtro de relevância nos tribunais",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Anuario-da-Justica-Federal-2026-destaca-impactos-do-filtro-de-relevancia-nos-tribunais.aspx",
+      "data": "2026-12-11T21:11:00.000Z"
+    },
+    {
       "fonte": "Agência Senado",
-      "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-      "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-      "data": "2026-12-11T14:45:59.000Z"
+      "titulo": "CCT aprova 14 concessões e renovações para emissoras de rádio",
+      "resumo": "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou na quarta-feira (9) 14 projetos de decreto legislativo (PDLs) que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. As matérias seguem para promulgação. Dos 14…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
+      "data": "2026-12-11T20:18:43.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "LDO de 2027 e vetos presidenciais estão na pauta do Congresso na terça",
+      "resumo": "Em sessão conjunta nesta terça-feira (15), às 10h, o Congresso Nacional pode votar o projeto da Lei de Diretrizes Orçamentárias (LDO) do próximo ano. Os senadores e deputados deverão analisar ainda 34 vetos presidenciais, além de projetos de abertura de créditos orçamentários e…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca",
+      "data": "2026-12-11T19:45:14.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Dino envia a Fachin pedido da PF para investigar instituto de Mendonça",
+      "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), enviou ao presidente da Corte, ministro Edson Fachin, um pedido da Polícia Federal (PF) para investigar suspeitas de exploração de prestígio envolvendo o nome do ministro André Mendonça, do próprio STF. O pedido da PF…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca",
+      "data": "2026-12-11T19:23:00.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Comissão de Relações Exteriores aprecia indicações para chefiar seis embaixadas",
+      "resumo": "A Comissão de Relações Exteriores (CRE) do Senado tem reunião marcada para a próxima terça-feira (15), às 9h, para examinar a indicação de seis diplomatas para chefiar seis embaixadas brasileiras. Costa do Marfim: Antônio Augusto Martins Cesar (MSF 58/2026), relatada pelo…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/comissao-de-relacoes-exteriores-aprecia-indicacoes-para-chefiar-seis-embaixadas",
+      "data": "2026-12-11T19:13:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "STJ participa do Encontro Nacional de Heteroidentificação",
+      "resumo": "STJ participa do Encontro Nacional de Heteroidentificação",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-participa-do-Encontro-Nacional-de-Heteroidentificacao.aspx",
+      "data": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Ministros Afrânio Vilela e Teodoro Silva Santos recebem Título de Cidadão Espírito-Santense",
+      "resumo": "Ministros Afrânio Vilela e Teodoro Silva Santos recebem Título de Cidadão Espírito-Santense",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Ministros-Afranio-Vilela-e-Teodoro-Silva-Santos-recebem-Titulo-de-Cidadao-Espirito-Santense.aspx",
+      "data": "2026-12-11T18:05:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Golpistas simulam audiências judiciais para roubar dados bancários",
+      "resumo": "Golpistas têm se passado por defensores públicos federais para aplicar golpes por meio de videochamadas que simulam audiências em tribunais superiores. Segundo a Defensoria Pública da União, foram registradas pelo menos 137 tentativas de golpes utilizando nomes de defensores…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+      "data": "2026-12-11T14:47:00.000Z"
     },
     {
       "fonte": "Agência Brasil · Justiça",
@@ -14,13 +63,6 @@
       "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
       "data": "2026-12-11T13:58:00.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "MP amplia recursos de loterias para esporte e destina parcela à Embratur",
-      "resumo": "O governo federal publicou medida provisória que amplia a parcela da arrecadação de loterias destinada ao esporte e reserva 0,83% dos recursos para a Agência Brasileira de Promoção Internacional do Turismo (Embratur). Para isso, o percentual de arrecadação com as loterias…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcela-a-embratur",
-      "data": "2026-12-11T13:45:21.000Z"
     },
     {
       "fonte": "STJ",
@@ -65,13 +107,6 @@
       "data": "2026-12-10T22:59:00.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
-      "resumo": "O presidente do Senado, Davi Alcolumbre, participou da cerimônia de diplomação do presidente da República, Luiz Inácio Lula da Silva, e do vice-presidente, Geraldo Alckmin, nesta quinta-feira (10) no Tribunal Superior Eleitoral (TSE). A diplomação é o fechamento do processo…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-tse",
-      "data": "2026-12-10T22:36:17.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "STJ promove debate internacional sobre crédito público e crise empresarial",
       "resumo": "STJ promove debate internacional sobre crédito público e crise empresarial",
@@ -107,46 +142,11 @@
       "data": "2026-12-10T10:48:00.000Z"
     },
     {
-      "fonte": "STJ",
-      "titulo": "Local de agência em contrato bancário define foro para ações contra instituições financeiras, decide Segunda Seção",
-      "resumo": "Ao analisar conflito de competência, a Segunda Seção entendeu que a mudança do local de julgamento realizada de ofício pelo juiz não pode acontecer simplesmente porque o magistrado entende que outro foro é mais conveniente ou adequado para julgar a ação.",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Local-de-agencia-em-contrato-bancario-define-foro-para-acoes-contra-instituicoes-financeiras--decide-Segunda-Secao.aspx",
-      "data": "2026-12-10T10:00:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
-      "resumo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "data": "2026-12-10T10:00:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
-      "resumo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
-      "data": "2026-12-09T19:50:00.000Z"
-    },
-    {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
       "resumo": "A Advocacia-Geral da União (AGU) ingressou com uma ação civil pública com pedido de indenização de quase R$ 30 milhões contra dez influenciadores digitais que faziam propagandas de sites de aposta por quota fixa, conhecidas como bets. O órgão se baseou na medida provisória…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets",
       "data": "2026-12-09T15:10:00.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "GCM e PM são proibidas de usar spray contra população de rua em SP",
-      "resumo": "A Justiça de São Paulo proibiu a Guarda Civil Metropolitana (GCM) e a Polícia Militar (PM) de usar gás lacrimogêneo e spray de pimenta de maneira indiscriminada contra a população em situação de rua. Segundo determinação da Justiça paulista, os agentes devem se abster “do…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gcm-e-pm-sao-proibidas-de-usar-spray-contra-populacao-de-rua-em-sp",
-      "data": "2026-12-09T14:52:00.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "STF forma maioria a favor da Lei da Dosimetria",
-      "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria. A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. A maioria foi formada após o voto do…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
-      "data": "2026-12-06T17:50:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
