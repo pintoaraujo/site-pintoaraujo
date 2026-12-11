@@ -1,6 +1,41 @@
 {
-  "atualizadoEm": "2026-12-11T10:34:51.514Z",
+  "atualizadoEm": "2026-12-11T16:26:29.061Z",
   "itens": [
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+      "resumo": "Vai à sanção o projeto de lei do ajuste fiscal que, entre outras coisas, taxa grandes empresas de tecnologia da informação, as big techs, aumenta o imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 foi aprovado na noite dessa quinta-feira (10) na…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+      "data": "2026-12-11T14:45:59.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para a próxima segunda-feira (14) a retomada do julgamento sobre a implementação no país da escala de trabalho 5x2, com cinco dias de trabalho e dois de descanso por semana. A retomada do julgamento…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+      "data": "2026-12-11T13:58:00.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "MP amplia recursos de loterias para esporte e destina parcela à Embratur",
+      "resumo": "O governo federal publicou medida provisória que amplia a parcela da arrecadação de loterias destinada ao esporte e reserva 0,83% dos recursos para a Agência Brasileira de Promoção Internacional do Turismo (Embratur). Para isso, o percentual de arrecadação com as loterias…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mp-amplia-recursos-de-loterias-para-esporte-e-destina-parcela-a-embratur",
+      "data": "2026-12-11T13:45:21.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "STJ suspende prazos processuais a partir de 20 de dezembro",
+      "resumo": "STJ suspende prazos processuais a partir de 20 de dezembro",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
+      "data": "2026-12-11T10:50:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+      "resumo": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Primeira-Secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-Fundeb-e-do-Fundef.aspx",
+      "data": "2026-12-11T10:05:00.000Z"
+    },
     {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
@@ -37,60 +72,11 @@
       "data": "2026-12-10T22:36:17.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Izalci exalta trabalho dos auditores independentes em sessão especial",
-      "resumo": "Os desafios da contabilidade diante da inteligência artificial, da transformação digital, das exigências de sustentabilidade e da reforma tributária marcaram a sessão especial do Senado desta quinta-feira (10), que celebrou os 55 anos do Instituto de Auditoria Independente do…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
-      "data": "2026-12-10T22:30:47.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "STJ promove debate internacional sobre crédito público e crise empresarial",
       "resumo": "STJ promove debate internacional sobre crédito público e crise empresarial",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
       "data": "2026-12-10T22:16:00.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Marco legal das finanças abertas avança no Senado",
-      "resumo": "A Comissão de Ciência e Tecnologia do Senado (CCT) aprovou na quarta-feira (9) o projeto que estabelece o marco legal das finanças abertas (Open Finance). O projeto (PLP 207/2023) regula o compartilhamento de dados e serviços financeiros com o objetivo de estimular a…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/marco-legal-das-financas-abertas-avanca-no-senado",
-      "data": "2026-12-10T21:48:20.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
-      "resumo": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurso para votação no…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
-      "data": "2026-12-10T21:30:20.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-      "resumo": "O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das contas públicas…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-      "data": "2026-12-10T21:24:24.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Política nacional de incentivo à fruticultura segue para o Plenário",
-      "resumo": "Produtores de frutas poderão contar com crédito rural favorecido, assistência técnica e apoio à exportação. É o que prevê a Política Nacional de Incentivo à Produção de Frutas (PNIPF), criada por projeto aprovado nesta quarta-feira (9) pela Comissão de Agricultura e Reforma…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/politica-nacional-de-incentivo-a-fruticultura-segue-para-o-plenario",
-      "data": "2026-12-10T21:16:25.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Termos como 'leite' e 'iogurte' podem ficar restritos a produtos lácteos, decide CRA",
-      "resumo": "Alimentos de origem vegetal poderão ser proibidos de usar nomes associados a produtos lácteos, como “leite”, “manteiga” e “iogurte”. O projeto com essa regra foi aprovado na quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado, que aprovou também um…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/termos-como-leite-e-iogurte-podem-ficar-restritos-a-produtos-lacteos-decide-cra",
-      "data": "2026-12-10T20:43:57.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
-      "resumo": "A Comissão de Agricultura do Senado (CRA) aprovou na quarta-feira (9) um projeto de lei que reduz a fração mínima de parcelamento de imóveis rurais para 5 mil metros quadrados — o equivalente a meio hectare. O projeto (PL 6.088/2023) é de autoria do deputado federal Zé Trovão…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
-      "data": "2026-12-10T20:28:13.000Z"
     },
     {
       "fonte": "STJ",
@@ -142,20 +128,6 @@
       "data": "2026-12-09T19:50:00.000Z"
     },
     {
-      "fonte": "STJ",
-      "titulo": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-      "resumo": "Entender Direito debate litigância abusiva e repetitivo sobre interesse de agir em ações de consumo",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/9122026-Entender-Direito-debate-litigancia-abusiva-e-repetitivo-sobre-interesse-de-agir-em-acoes-de-consumo.aspx",
-      "data": "2026-12-09T18:19:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
-      "resumo": "Ministro Sérgio Kukina trata dos avanços e desafios da inclusão das pessoas com deficiência no Poder Judiciário",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-Ministro-Sergio-Kukina-trata-dos-avancos-e-desafios-da-inclusao-das-pessoas-com-deficiencia-no-Poder-Judiciario.aspx",
-      "data": "2026-12-09T15:21:00.000Z"
-    },
-    {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
       "resumo": "A Advocacia-Geral da União (AGU) ingressou com uma ação civil pública com pedido de indenização de quase R$ 30 milhões contra dez influenciadores digitais que faziam propagandas de sites de aposta por quota fixa, conhecidas como bets. O órgão se baseou na medida provisória…",
@@ -175,13 +147,6 @@
       "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria. A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. A maioria foi formada após o voto do…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
       "data": "2026-12-06T17:50:00.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
-      "resumo": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024, de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do ministro Alexandre de Moraes, neste sábado…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
-      "data": "2026-12-05T18:27:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
