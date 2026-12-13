@@ -1,12 +1,26 @@
 {
-  "atualizadoEm": "2026-12-12T21:59:23.182Z",
+  "atualizadoEm": "2026-12-13T10:19:55.222Z",
   "itens": [
     {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Governo confirma mais 31 atrações musicais para a posse de Lula",
-      "resumo": "O governo federal anunciou, na manhã deste sábado (12), mais 31 atrações musicais que vão se apresentar no dia 5 de janeiro, na posse do quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília. Com isso, passam a ser 38 os confirmados para o evento, que foi batizado…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
-      "data": "2026-12-12T17:04:00.000Z"
+      "fonte": "STJ",
+      "titulo": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026",
+      "resumo": "Caso Boate Kiss e teses sobre cálculo de pena por tráfico marcaram julgamentos de direito penal em 2026",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Caso-Boate-Kiss-e-teses-sobre-calculo-de-pena-por-trafico-marcaram-julgamentos-de-direito-penal-em-2026.aspx",
+      "data": "2026-12-13T10:00:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Relações familiares e mundo digital: decisões que marcaram o direito privado no STJ em 2026",
+      "resumo": "Relações familiares e mundo digital: decisões que marcaram o direito privado no STJ em 2026",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Relacoes-familiares-e-mundo-digital-decisoes-que-marcaram-o-direito-privado-no-STJ-em-2026.aspx",
+      "data": "2026-12-13T09:50:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público",
+      "resumo": "Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx",
+      "data": "2026-12-13T09:45:00.000Z"
     },
     {
       "fonte": "STJ",
@@ -114,27 +128,6 @@
       "data": "2026-12-10T22:59:00.000Z"
     },
     {
-      "fonte": "STJ",
-      "titulo": "STJ promove debate internacional sobre crédito público e crise empresarial",
-      "resumo": "STJ promove debate internacional sobre crédito público e crise empresarial",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "data": "2026-12-10T22:16:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização",
-      "resumo": "Seminário discute litigância, segurança jurídica e soluções para minimizar a judicialização",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Seminario-discute-litigancia--seguranca-juridica-e-solucoes-para-minimizar-a-judicializacao.aspx",
-      "data": "2026-12-10T18:14:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Homenagens e anúncio de novos projetos marcam comemoração dos 20 anos da Enfam",
-      "resumo": "Homenagens e anúncio de novos projetos marcam comemoração dos 20 anos da Enfam",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Homenagens-e-anuncio-de-novos-projetos-marcam-comemoracao-dos-20-anos-da-Enfam.aspx",
-      "data": "2026-12-10T14:24:00.000Z"
-    },
-    {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "Polícia faz operação contra esquema de lavagem de dinheiro do tráfico",
       "resumo": "A Polícia Civil de São Paulo cumpre nesta quinta-feira (10) mandados judiciais contra dez suspeitos de integrar uma rede de lavagem de dinheiro proveniente da venda de drogas ilegais. Nove empresas também são alvos da operação Falso Hulk. As diligências estão sendo realizadas na…",
@@ -147,6 +140,13 @@
       "resumo": "A 3ª Promotoria de Justiça de Rio Bonito (RJ) acompanha as investigações sobre a morte do prefeito da cidade, Marcos Abrahão, ocorrida na manhã dessa quarta-feira (9), na Avenida Manuel Duarte, no bairro Bela Vista. O Grupo de Apoio aos Promotores de São Gonçalo foi acionado e…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-acompanha-investigacoes-sobre-morte-do-prefeito-de-rio-bonito",
       "data": "2026-12-10T10:48:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "AGU quer R$ 30 milhões de influenciadores que divulgaram bets",
+      "resumo": "A Advocacia-Geral da União (AGU) ingressou com uma ação civil pública com pedido de indenização de quase R$ 30 milhões contra dez influenciadores digitais que faziam propagandas de sites de aposta por quota fixa, conhecidas como bets. O órgão se baseou na medida provisória…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets",
+      "data": "2026-12-09T15:10:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
