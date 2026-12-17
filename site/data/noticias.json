@@ -1,12 +1,82 @@
 {
-  "atualizadoEm": "2026-12-16T21:30:15.453Z",
+  "atualizadoEm": "2026-12-17T09:39:07.723Z",
   "itens": [
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Senado aprova reajuste para funções de confiança do TCU",
+      "resumo": "O Senado aprovou, no início da madrugada desta quinta-feira (17), o projeto de lei que reajusta em até 40% os valores pagos pelo exercício de funções de confiança no Tribunal de Contas da União (TCU). O texto segue para a sanção da Presidência da República. O projeto (PL…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-funcoes-de-confianca-do-tcu",
+      "data": "2026-12-17T04:04:37.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Senado aprova regulamentação da Rede Nacional de Dados em Saúde",
+      "resumo": "O Plenário do Senado aprovou projeto que institui em lei a Rede Nacional de Dados em Saúde (RNDS), estrutura que permite o intercâmbio de informações entre serviços públicos e privados de saúde de todo o país. A rede também dá suporte às plataformas do SUS Digital. Atualmente…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-regulamentacao-da-rede-nacional-de-dados-em-saude",
+      "data": "2026-12-17T03:54:54.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Aprovada criação do Dia Nacional de Conscientização sobre Doenças do Sangue",
+      "resumo": "O Senado aprovou nesta quarta-feira (16) o projeto de lei que institui o Dia Nacional de Conscientização sobre as Doenças do Sangue, a ser celebrado anualmente em 21 de março. O PL 5.981/2025, da deputada Marussa Boldrin (MDB-GO), segue para sanção presidencial. O objetivo é dar…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/aprovada-criacao-do-dia-nacional-de-conscientizacao-sobre-doencas-do-sangue",
+      "data": "2026-12-17T03:25:28.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+      "resumo": "O Plenário do Senado aprovou nesta quarta-feira (16), por 48 votos a 8, o projeto de lei complementar que permite ao produtor rural adiar o pagamento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) relativos às vendas de produtos in…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+      "data": "2026-12-17T03:15:25.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Senado aprova reajuste para servidores da Câmara; texto vai à sanção",
+      "resumo": "Os servidores da Câmara dos Deputados poderão ter reajuste nas tabelas de remuneração, dividido em quatro parcelas de 5%. O Senado aprovou projeto de que atualiza a estrutura salarial dos funcionários da Casa e cria nova tabela de remuneração para os ocupantes de cargos de…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao",
+      "data": "2026-12-17T03:09:24.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Reajuste dos servidores da Defensoria Pública da União avança à sanção",
+      "resumo": "Os servidores da Defensoria Pública da União (DPU) poderão ter reajuste salarial em três parcelas, a partir de setembro de 2027, e novas regras de carreira. O Senado aprovou na noite desta quarta-feira (16) o Projeto de Lei (PL) 6.275/2026, que segue para sanção. Relatada no…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reajuste-dos-servidores-da-defensoria-publica-da-uniao-avanca-a-sancao",
+      "data": "2026-12-17T03:03:26.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Estado brasileiro é condenado por falhas em caso de morte de bebês",
+      "resumo": "A Corte Interamericana de Direitos Humanos (Corte IDH) tornou pública nesta quarta-feira (16) uma sentença responsabilizando o Estado brasileiro pelas violações de direitos humanos no caso relacionado às mortes de recém-nascidos por infecção hospitalar na Unidade de Terapia…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
+      "data": "2026-12-16T22:39:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Relator vota para exigir que consumidor comprove tentativa de solução com fornecedor antes de acionar a Justiça",
+      "resumo": "Sob o rito dos recursos repetitivos, ministro Ricardo Villas Bôas Cueva estabeleceu uma série de critérios para validação da tentativa de solução extrajudicial prévia. Julgamento foi suspenso após pedido de vista da ministra Nancy Andrighi.",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Relator-vota-para-exigir-que-consumidor-comprove-tentativa-de-solucao-com-fornecedor-antes-de-acionar-a-Justica.aspx",
+      "data": "2026-12-16T21:48:00.000Z"
+    },
     {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "Fux manda TRE do Paraná diplomar Deltan Dallagnol como senador",
       "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), determinou nesta quarta-feira (16) a diplomação do ex-procurador Deltan Dallagnol (Novo) como senador eleito pelo Paraná. Na decisão, Fux derrubou uma liminar do ministro Flávio Dino, também do STF, que mais cedo havia…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador",
       "data": "2026-12-16T18:58:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "STJ incorpora 80 mil volumes da biblioteca de Rosa e Nelson Nery e consolida maior acervo jurídico da América Latina",
+      "resumo": "STJ incorpora 80 mil volumes da biblioteca de Rosa e Nelson Nery e consolida maior acervo jurídico da América Latina",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/161220STJ-incorpora-80-mil-volumes-da-biblioteca-de-Rosa-e-Nelson-Nery-e-consolida-maior-acervo-juridico-da-America-Latina-.aspx",
+      "data": "2026-12-16T18:49:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+      "resumo": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-STJ-vai-colaborar-com-futuro-Ministerio-da-Seguranca-Publica-e-enviara-sugestoes.aspx",
+      "data": "2026-12-16T18:13:00.000Z"
     },
     {
       "fonte": "Agência Brasil · Justiça",
@@ -37,46 +107,25 @@
       "data": "2026-12-16T13:29:00.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
-      "resumo": "O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo Castro (MDB-PI). —…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
-      "data": "2026-12-16T02:34:45.000Z"
+      "fonte": "STJ",
+      "titulo": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
+      "resumo": "Podcast STJ No Seu Dia aborda efeitos de aditamento em plano de recuperação judicial",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Podcast-STJ-No-Seu-Dia-aborda-efeitos-de-aditamento-em-plano-de-recuperacao-judicial.aspx",
+      "data": "2026-12-16T10:50:00.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda",
-      "resumo": "O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). Os recursos serão usados para financiar o Programa de Modernização da…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-autoriza-emprestimo-de-us-278-milhoes-para-o-ministerio-da-fazenda",
-      "data": "2026-12-16T02:27:26.000Z"
+      "fonte": "STJ",
+      "titulo": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
+      "resumo": "Primeira Seção vai definir se médicos federais têm direito a gratificação calculada sobre duas jornadas de 20 horas",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Primeira-Secao-vai-definir-se-medicos-federais-tem-direito-a-gratificacao-calculada-sobre-duas-jornadas-de-20.aspx",
+      "data": "2026-12-16T10:10:00.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Medidas de proteção a investidores em ativos virtuais seguem para sanção",
-      "resumo": "O dinheiro e os ativos virtuais que os investidores mantêm em empresas do setor ficarão separados do patrimônio dessas empresas e não poderão ser usados para pagar dívidas delas, nem em caso de falência. É o que prevê o projeto aprovado pelo Plenário do Senado nesta terça-feira…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-protecao-a-investidores-em-ativos-virtuais-seguem-para-sancao",
-      "data": "2026-12-16T02:15:55.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
-      "resumo": "O Plenário aprovou nesta terça-feira (15) um projeto de lei que estabelece a obrigatoriedade de alerta imediato em casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência. Chamado Alerta Pri, o aviso deverá ser enviado de forma gratuita pelas…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado",
-      "data": "2026-12-16T02:12:27.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Aprovado projeto que ratifica competências da Advocacia do Senado",
-      "resumo": "O Senado aprovou nesta terça-feira (15) um projeto de resolução que ratifica atos administrativos editados pela Comissão Diretora e pela Presidência da Casa entre 2024 e 2026. A proposta também consolida as atribuições da Advocacia do Senado Federal, órgão responsável pela…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aprovado-projeto-que-ratifica-competencias-da-advocacia-do-senado",
-      "data": "2026-12-16T01:57:32.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "DataSenado terá três pesquisas de opinião periódicas",
-      "resumo": "O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que determina a realização periódica de três pesquisas pelo Instituto DataSenado. Os estudos irão abordar a violência contras mulheres; o panorama político nacional; e a insegurança alimentar e a…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/datasenado-tera-tres-pesquisas-de-opiniao-periodicas",
-      "data": "2026-12-16T01:56:24.000Z"
+      "fonte": "STJ",
+      "titulo": "Professores do magistério superior podem ser removidos entre instituições federais, confirma Primeira Seção em repetitivo",
+      "resumo": "Colegiado considerou que, com a edição de legislação específica para as Instituições federais de Ensino Superior, os integrantes da carreira do magistério superior formam um quadro único em todo o país.",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
+      "data": "2026-12-16T09:55:00.000Z"
     },
     {
       "fonte": "Agência Brasil · Justiça",
@@ -100,13 +149,6 @@
       "data": "2026-12-15T22:33:00.000Z"
     },
     {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
-      "resumo": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026). O voto da ministra foi depositado nesta terça-feira (15), no plenário virtual, deixando o placar em sete votos a…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
-      "data": "2026-12-15T22:19:00.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
       "resumo": "STJ sedia lançamento do livro Código Tributário Nacional Comentado em sua Moldura Constitucional em março",
@@ -126,48 +168,6 @@
       "resumo": "STJ lança obra sobre os desafios e as perspectivas da relevância da questão de direito federal",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-lanca-obra-sobre-os-desafios-e-as-perspectivas-da-relevancia-da-questao-de-direito-federal.aspx",
       "data": "2026-12-15T19:09:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
-      "resumo": "STJ reforça proteção contra ameaças cibernéticas com nova política de segurança da informação",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-reforca-protecao-contra-ameacas-ciberneticas-com-nova-politica-de-seguranca-da-informacao.aspx",
-      "data": "2026-12-15T11:24:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
-      "resumo": "STJ Notícias aborda indenização por falha no airbag, apesar de culpa do motorista",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-STJ-Noticias-aborda-indenizacao-por-falha-no-airbag--apesar-de-culpa-do-motorista.aspx",
-      "data": "2026-12-15T10:45:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
-      "resumo": "Prazo de prescrição para cobrar honorários advocatícios começa no vencimento do contrato, e não no de cada parcela",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prazo-de-prescricao-para-cobrar-honorarios-advocaticios-comeca-no-vencimento-do-contrato--e-nao-no-de-cada-parcela.aspx",
-      "data": "2026-12-15T10:00:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
-      "resumo": "Incorporação da biblioteca particular de Rosa e Nelson Nery acontece hoje (15)",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Incorporacao-da-biblioteca-particular-de-Rosa-e-Nelson-Nery-acontece-hoje--15-.aspx",
-      "data": "2026-12-15T10:00:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Relevância: STJ definirá se cliente pode cancelar débito automático de empréstimo em conta-corrente de forma unilateral",
-      "resumo": "Julgamento pela técnica de formação de precedente qualificado busca pacificar o entendimento entre as turmas de direito privado do tribunal sobre o tema.",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Relevancia-STJ-definira-se-cliente-pode-cancelar-debito-automatico-de-emprestimo-em-conta-corrente-de-forma.aspx",
-      "data": "2026-12-15T09:50:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
-      "resumo": "Desafios e perspectivas da relevância encerram simpósio no STJ sobre o novo sistema",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/14122026-Desafios-e-perspectivas-da-relevancia-encerram-simposio-no-STJ-sobre-o-novo-sistema.aspx",
-      "data": "2026-12-15T00:16:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
