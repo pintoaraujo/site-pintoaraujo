@@ -1,26 +1,82 @@
 {
-  "atualizadoEm": "2026-12-17T21:29:04.566Z",
+  "atualizadoEm": "2026-12-18T09:38:37.072Z",
   "itens": [
+    {
+      "fonte": "Agência Senado",
+      "titulo": "LDO é aprovada com meta de superávit de R$ 73,2 bilhões",
+      "resumo": "O Congresso Nacional aprovou na noite desta quinta-feira (17) o projeto da Lei de Diretrizes Orçamentárias para 2027 (LDO – PLN 2/2026), com previsão de despesas de R$ 7,5 trilhões para o ano de 2027. O governo federal terá como meta um superávit primário de R$ 73,2 bilhões em…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
+      "data": "2026-12-18T02:55:42.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Congresso Nacional aprova Orçamento 2027",
+      "resumo": "O Congresso Nacional aprovou o projeto da Lei Orçamentária Anual, a LOA 2027, com despesas de R$ 7,5 trilhões e previsão de que as receitas superem as despesas em R$ 108,5 bilhões (bem acima da meta fiscal de R$ 73,2 bilhões positivos). O texto que segue para sanção da…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
+      "data": "2026-12-18T02:39:02.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Congresso torna permanente comissão de combate à violência contra a mulher",
+      "resumo": "O Congresso Nacional aprovou nesta quinta-feira (17) a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerrarias suas atividades em janeiro de 2027. O projeto de resolução do Congresso Nacional que garante essa…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-torna-permanente-comissao-de-combate-a-violencia-contra-a-mulher",
+      "data": "2026-12-18T02:08:21.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
+      "resumo": "Senadores e deputados aprovaram, nesta quinta-feira (17), seis projetos de lei do Congresso Nacional (PLNs) que abrem créditos no total de R$ 27,9 milhões para ministérios, tribunais, empresas estatais e outros órgãos da administração federal. As propostas, todas apresentadas…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
+      "data": "2026-12-18T01:53:47.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
+      "resumo": "Empresas pagarão menos tributos ao contratar jovens de 18 a 29 anos que nunca tiveram carteira assinada, como forma de incentivar a entrada dessa faixa etária no mercado de trabalho. É o que decidiu o Congresso Nacional nesta na quinta-feira (17), ao derrubar o veto integral da…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
+      "data": "2026-12-18T00:38:55.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
+      "resumo": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux determinou que o Tribunal Regional Eleitoral (TRE) do Paraná restabeleça a validade da diplomação do senador eleito do Paraná Deltan Dallagnol. Na decisão, Fux afirma que a decisão do também ministro Flávio Dino suspendendo a…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
+      "data": "2026-12-18T00:34:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
+      "resumo": "Biblioteca STJ-Enfam recebe comitiva de magistrados e apresenta avanços, coleções especiais e serviços de informação jurídica",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Biblioteca-STJ-Enfam-recebe-comitiva-de-magistrados-e-apresenta-avancos--colecoes-especiais-e-servicos-de-info.aspx",
+      "data": "2026-12-17T23:21:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
+      "resumo": "O ministro do Supremo Tribunal Federal Flávio Dino deu um prazo de 24 horas para que o Tribunal Regional Eleitoral (TRE) do Paraná explique porque diplomou o ex-procurador e senador eleito do estado Deltan Dallagnol. No documento, o ministro afirmou que o TRE-PR foi informado…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
+      "data": "2026-12-17T22:59:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
+      "resumo": "A Polícia Federal e o Ministério Público do Rio de Janeiro (MPRJ) deflagraram nesta quinta-feira (17) a Operação Casta, para desarticular o núcleo financeiro de uma milícia que atua na zona oeste do Rio de Janeiro. O Grupo de Atuação Especializada de Combate ao Crime Organizado…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-e-do-mprj-mira-nucleo-financeiro-de-milicia-no-rio",
+      "data": "2026-12-17T22:21:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "TSE suspende diplomação de Deltan Dallagnol",
+      "resumo": "O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), tornou sem efeito a diplomação do ex-procurador e senador eleito pelo Paraná Deltan Dallagnol (Novo) e dos suplentes Wilson Picler (PL) e Markenson Marques dos Santos (Novo). O ministro atendeu a um…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol",
+      "data": "2026-12-17T21:54:00.000Z"
+    },
     {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
       "resumo": "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes apresentou nesta quinta-feira (17) uma questão de ordem para definir os limites de atuação dos ministros da Corte. O objetivo é evitar que os magistrados suspendam ou modifiquem, individualmente, decisões de outros…",
       "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
       "data": "2026-12-17T21:16:00.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Rádio Senado ganha prêmio por reportagem sobre enfermeiras na 2ª Guerra",
-      "resumo": "A Rádio Senado conquistou o 1º Prêmio Cofen de Jornalismo com a reportagem especial Além do Front: as enfermeiras brasileiras na Segunda Guerra Mundial, dos jornalistas Leila Herédia, Mauricio de Santi e Henrique Nascimento. A premiação, promovida pelo Conselho Federal de…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/radio-senado-ganha-premio-por-reportagem-sobre-enfermeiras-na-2a-guerra",
-      "data": "2026-12-17T20:13:55.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Comissão conclui Orçamento de 2027, que será votado hoje pelo Congresso",
-      "resumo": "O Orçamento de 2027 prevê que as receitas superem as despesas em R$ 108,5 bilhões, acima da meta fiscal de R$ 73,2 bilhões. O relatório final do projeto, que soma despesas de R$ 7,5 trilhões, foi aprovado pela Comissão Mista de Orçamento (CMO) e será votado pelo Plenário do…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/comissao-conclui-orcamento-de-2027-que-sera-votado-hoje-pelo-congresso",
-      "data": "2026-12-17T19:51:58.000Z"
     },
     {
       "fonte": "Agência Brasil · Justiça",
@@ -44,48 +100,6 @@
       "data": "2026-12-17T17:33:00.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
-      "resumo": "A Comissão de Direitos Humanos (CDH) aprovou, nesta quinta-feira (17), um projeto de lei que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano no acesso a serviços essenciais, como bancos, saúde, previdência social, água e energia elétrica…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
-      "data": "2026-12-17T16:35:15.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Izalci cobra votação de medida provisória que proíbe bets",
-      "resumo": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Izalci Lucas (PL-DF) cobrou a votação da medida provisória que proíbe o funcionamento das plataformas regulamentadas de apostas eletrônicas no Brasil. O parlamentar alertou para o risco de a MP 1.394/2026 perder a…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/izalci-cobra-votacao-de-medida-provisoria-que-proibe-bets",
-      "data": "2026-12-17T15:45:41.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Girão propõe restringir sessões remotas no Senado",
-      "resumo": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Eduardo Girão (Novo-CE) defendeu que as sessões remotas e semipresenciais deixem de ser uma prática habitual no Senado. O parlamentar anunciou a apresentação do projeto de resolução (PRS) 8/2026 que altera o…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/girao-propoe-restringir-sessoes-remotas-no-senado",
-      "data": "2026-12-17T15:35:57.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Em despedida, Soraya Thronicke destaca atuação em defesa das mulheres",
-      "resumo": "A senadora Soraya Thronicke (PSB-MS) destacou sua atuação legislativa e a defesa dos direitos das mulheres em discurso de despedida no Plenário, nesta quinta-feira (17). Ela informou ter participado de mais de 770 proposições legislativas e ressaltou iniciativas relacionadas à…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/em-despedida-soraya-thronicke-destaca-atuacao-em-defesa-das-mulheres",
-      "data": "2026-12-17T15:35:15.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Polícia de São Paulo faz operações contra lavagem de dinheiro",
-      "resumo": "A Polícia Civil paulista está fazendo, nesta quinta-feira (17), duas operações contra lavagem de dinheiro. Uma das ações tem como alvo um grupo acusado de desviar R$ 8 milhões de uma instituição financeira e lavar os recursos em criptoativos. A operação Ciber Noel cumpre quatro…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro",
-      "data": "2026-12-17T14:44:00.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, determinou nesta quinta-feira (17) que a Procuradoria-Geral da República (PGR) manifeste, no prazo regimental de 15 dias, sua opinião sobre o julgamento de dois pedidos de investigação contra ministros do próprio STF…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
-      "data": "2026-12-17T14:13:00.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
       "resumo": "Rádio Decidendi aborda uso da “teimosinha” em bloqueios de valores pelo Sisbajud",
@@ -100,25 +114,11 @@
       "data": "2026-12-17T10:35:00.000Z"
     },
     {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "MPRJ e Polícia fazem operação contra contraventor e crime organizado",
-      "resumo": "O Grupo de Atuação Especializada no Combate ao Crime Organizado do Ministério Público do Estado do Rio de Janeiro (Gaeco), em ação conjunta com a Delegacia de Homicídios da Capital, realizaram, nessa quarta-feira (16), operação contra o crime organizado e o contraventor Adilson…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mprj-e-policia-fazem-operacao-contra-contraventor-e-crime-organizado",
-      "data": "2026-12-17T10:02:00.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
       "resumo": "Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
       "data": "2026-12-17T10:00:00.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Estado brasileiro é condenado por falhas em caso de morte de bebês",
-      "resumo": "A Corte Interamericana de Direitos Humanos (Corte IDH) tornou pública nesta quarta-feira (16) uma sentença responsabilizando o Estado brasileiro pelas violações de direitos humanos no caso relacionado às mortes de recém-nascidos por infecção hospitalar na Unidade de Terapia…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes",
-      "data": "2026-12-16T22:39:00.000Z"
     },
     {
       "fonte": "STJ",
@@ -161,13 +161,6 @@
       "resumo": "Colegiado considerou que, com a edição de legislação específica para as Instituições federais de Ensino Superior, os integrantes da carreira do magistério superior formam um quadro único em todo o país.",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/16122026-Professores-do-magisterio-superior-podem-ser-removidos-entre-instituicoes-federais--confirma-Primeira-Secao.aspx",
       "data": "2026-12-16T09:55:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
-      "resumo": "Prisão domiciliar para mães é medida de proteção à criança, não benefício à presa, afirma Quinta Turma",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/15122026-Prisao-domiciliar-para-maes-e-medida-de-protecao-a-crianca--nao-beneficio-a-presa--afirma-Quinta-Turma.aspx",
-      "data": "2026-12-15T23:12:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
