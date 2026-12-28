@@ -1,6 +1,62 @@
 {
-  "atualizadoEm": "2026-12-28T09:51:01.417Z",
+  "atualizadoEm": "2026-12-28T15:40:41.526Z",
   "itens": [
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Governadores tomam posse em nova data em 2027; quatro são senadores",
+      "resumo": "Pela primeira vez, os governadores e vice-governadores dos 26 estados e do Distrito Federal tomarão posse em 6 de janeiro, cinco dias depois da data tradicional. Entre os eleitos que assumem o comando dos estados em 2027 estão quatro senadores. Cleitinho (Republicanos-MG)…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/governadores-tomam-posse-em-nova-data-em-2027-quatro-sao-senadores",
+      "data": "2026-12-28T15:37:24.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Vetada inclusão de equoterapia entre práticas terapêuticas do SUS",
+      "resumo": "O presidente da República, Luiz Inácio Lula da Silva, decidiu por vetar integralmente projeto de lei que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). O PL 3.446/2029, aprovado no Senado em 2 de dezembro, permite que o…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vetada-inclusao-de-equoterapia-entre-praticas-terapeuticas-do-sus",
+      "data": "2026-12-28T15:36:25.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, propôs nesta segunda-feira (28) mudanças no Regimento Interno da Corte para impedir que um ministro derrube decisão monocrática (individual) do outro, no que ficou conhecido como “guerra de liminares”. A proposta de…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+      "data": "2026-12-28T15:06:00.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+      "resumo": "Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+      "data": "2026-12-28T14:19:01.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+      "resumo": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que desestabilizaram a economia mundial, do tarifaço dos Estados Unidos, das eleições gerais e de um dos…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
+      "data": "2026-12-28T13:04:12.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Medida provisória abre crédito de R$ 3 bilhões para precatórios do Fundef",
+      "resumo": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+      "data": "2026-12-28T12:55:14.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
+      "resumo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Tribunal-tera-sistema-atualizado-para-calcular-custas-processuais-conforme-novos-criterios-legais.aspx",
+      "data": "2026-12-28T09:55:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Divulgada lista de 78 desembargadores estaduais que concorrem às vagas de ministro, com 17 mulheres inscritas",
+      "resumo": "O número de candidatos é cerca de 37% superior ao registrado no último processo, realizado em 2023, quando 57 desembargadores disputaram duas cadeiras no tribunal.",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28122026-Divulgada-lista-de-78-desembargadores-estaduais-que-concorrem-as-vagas-de-ministro--com-17-mulheres-inscritas.aspx",
+      "data": "2026-12-28T09:50:00.000Z"
+    },
     {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "EBC esclarece atuação na cobertura da posse",
@@ -25,7 +81,7 @@
     {
       "fonte": "STJ",
       "titulo": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
-      "resumo": "Em cenário de crescimento de processos sobre a violência de gênero, tribunal julga mais de dois mil processos sobre o tema apenas em 2026. Decisões reforçam sistema de proteção de vítimas e garantia de direitos.",
+      "resumo": "Em cenário de crescimento de processos sobre violência de gênero, tribunal julga mais de dois mil processos sobre o tema apenas em 2026. Decisões reforçam sistema de proteção de vítimas e garantia de direitos.",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25122026-STJ-cumpre-meta-do-CNJ-para-julgamento-de-casos-de-violencia-contra-a-mulher.aspx",
       "data": "2026-12-25T09:50:00.000Z"
     },
@@ -93,46 +149,11 @@
       "data": "2026-12-23T19:30:01.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Lei libera R$ 2,7 milhões para quatro ministérios",
-      "resumo": "Foi publicada nesta quarta-feira (23), em edição extra do Diário Oficial da União, a lei que libera cerca de R$ 2,76 milhões neste ano para quatro ministérios (Lei 15.593). A norma teve origem no PLN 31/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Os…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-libera-r-2-7-milhoes-para-quatro-ministerios",
-      "data": "2026-12-23T19:20:59.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "TRT do Paraná receberá R$ 3,9 milhões para aquisição de terreno",
-      "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera cerca de R$ 4,2 milhões para a Justiça do Trabalho e para a Justiça Eleitoral (Lei 15.591, de 2026). A maior parte dos recursos, R$ 3,9 milhões, será destinada ao Tribunal Regional do Trabalho da…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terreno",
-      "data": "2026-12-23T19:02:50.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
-      "resumo": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis. A Lei 15.595, que abre crédito suplementar ao Orçamento de Investimento da União, foi sancionada pelo…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
-      "data": "2026-12-23T18:58:27.000Z"
-    },
-    {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-      "resumo": "A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários. O economista é alvo da Operação Iznop, que investiga uma organização criminosa suspeita de cometer crimes contra o Sistema Financeiro…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
-      "data": "2026-12-23T18:34:00.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
       "resumo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
       "data": "2026-12-23T14:40:00.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
-      "resumo": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda). A suspensão integral da norma foi determinada pelo Decreto Legislativo 105, de 2026…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
-      "data": "2026-12-23T13:39:55.000Z"
     },
     {
       "fonte": "STJ",
@@ -161,20 +182,6 @@
       "resumo": "STJ Notícias aborda nulidade de intimação por WhatsApp para autorizar prisão de devedor de pensão",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-STJ-Noticias-aborda-nulidade-de-intimacao-por-WhatsApp-para-autorizar-prisao-de-devedor-de-pensao-.aspx",
       "data": "2026-12-22T10:05:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Intimação para cumprimento de sentença de assistido pela Defensoria Pública deve ser feita por aviso de recebimento",
-      "resumo": "Terceira Turma entendeu que a intimação pessoal, nessa fase do processo, é fundamental para que o executado tenha ciência da obrigação e possa cumprir voluntariamente a decisão judicial.",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/22122026-Intimacao-para-cumprimento-de-sentenca-de-assistido-pela-Defensoria-Publica-deve-ser-feita-por-aviso.aspx",
-      "data": "2026-12-22T09:50:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-      "resumo": "Portaria define feriados e pontos facultativos do STJ em 2027",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/21122026-Portaria-define-feriados-e-pontos-facultativos-do-STJ-em-2027.aspx",
-      "data": "2026-12-21T18:20:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
