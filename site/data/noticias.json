@@ -1,6 +1,48 @@
 {
-  "atualizadoEm": "2026-12-30T09:42:32.425Z",
+  "atualizadoEm": "2026-12-30T15:41:14.210Z",
   "itens": [
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+      "resumo": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+      "data": "2026-12-30T14:16:06.000Z"
+    },
+    {
+      "fonte": "Agência Senado",
+      "titulo": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "resumo": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e…",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+      "data": "2026-12-30T12:45:14.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
+      "resumo": "Novas custas no STJ começam a valer em 1º de janeiro; saiba como calcular os valores e realizar o pagamento",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Novas-custas-no-STJ-comecam-a-valer-no-dia-1o-de-janeiro--saiba-como-calcular-os-valores-e-realizar-o-pagamento.aspx",
+      "data": "2026-12-30T12:05:00.000Z"
+    },
+    {
+      "fonte": "Agência Brasil · Justiça",
+      "titulo": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
+      "resumo": "O suspeito de atear fogo a uma loja de decoração no Rio Darlan Rodrigues, de 43 anos, ficará preso preventivamente. Dois bombeiros morreram no combate ao incêndio e um terceiro ficou ferido. A decisão foi tomada após audiência de custódia, nessa terça-feira (29). Darlan tem 30…",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
+      "data": "2026-12-30T11:54:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Suspeito de integrar grupo que traficava maconha em sofás seguirá preso",
+      "resumo": "Suspeito de integrar grupo que traficava maconha em sofás seguirá preso",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Suspeito-de-integrar-grupo-que-traficava-maconha-em-sofas-seguira-preso.aspx",
+      "data": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "fonte": "STJ",
+      "titulo": "Justiça deve verificar capacidade civil do contratante antes da arbitragem quando houver indícios de incapacidade",
+      "resumo": "Na decisão, Quarta Turma destacou que a capacidade civil é pressuposto necessário à contratação da arbitragem e pode ser verificada de forma excepcional pelo Judiciário.",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30122026-Justica-deve-verificar-capacidade-civil-do-contratante-antes-da-arbitragem-quando-houver-indicios-de-incapacidade.aspx",
+      "data": "2026-12-30T09:55:00.000Z"
+    },
     {
       "fonte": "Agência Brasil · Justiça",
       "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
@@ -65,20 +107,6 @@
       "data": "2026-12-29T17:46:40.000Z"
     },
     {
-      "fonte": "Agência Senado",
-      "titulo": "Toledo, no Paraná, recebe título de capital nacional da proteína animal",
-      "resumo": "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.608, que dá ao município de Toledo, localizado no oeste paranaense, o título de Capital Nacional da Proteína Animal. A norma teve origem no PL 2.298/2024, projeto de lei apresentado pelo deputado federal…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/toledo-no-parana-recebe-titulo-de-capital-nacional-da-proteina-animal",
-      "data": "2026-12-29T17:44:15.000Z"
-    },
-    {
-      "fonte": "Agência Senado",
-      "titulo": "Lei garante assistência integral pelo SUS a vítimas de queimaduras",
-      "resumo": "Vítimas de queimaduras terão direito a tratamento integral pelo Sistema Único de Saúde (SUS), incluindo o cuidado com sequelas de qualquer natureza. É o que prevê uma lei publicada nesta terça-feira (29) no Diário Oficial da União, com dois vetos. A norma assegura o acesso aos…",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
-      "data": "2026-12-29T17:30:56.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "STJ abre novo prazo para habilitação de expositores na Feira do Pequeno Produtor",
       "resumo": "STJ abre novo prazo para habilitação de expositores na Feira do Pequeno Produtor",
@@ -135,13 +163,6 @@
       "data": "2026-12-28T16:45:00.000Z"
     },
     {
-      "fonte": "Agência Brasil · Justiça",
-      "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
-      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta segunda-feira (28) a pena de mais 47 condenados por participação nos atos golpistas de 8 de janeiro de 2023, quando as sedes dos Três Poderes foram invadidas e depredadas por apoiadores do…",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro",
-      "data": "2026-12-28T16:01:00.000Z"
-    },
-    {
       "fonte": "STJ",
       "titulo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
       "resumo": "Tribunal terá sistema atualizado para calcular custas processuais conforme novos critérios legais",
@@ -161,27 +182,6 @@
       "resumo": "Em cenário de crescimento de processos sobre violência de gênero, tribunal julga mais de dois mil processos sobre o tema apenas em 2026. Decisões reforçam sistema de proteção de vítimas e garantia de direitos.",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25122026-STJ-cumpre-meta-do-CNJ-para-julgamento-de-casos-de-violencia-contra-a-mulher.aspx",
       "data": "2026-12-25T09:50:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
-      "resumo": "Busca e apreensão em empresa exige demonstração de elementos de prova do crime investigado no local",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Busca-e-apreensao-em-empresa-exige-demonstracao-de-elementos-de-prova-do-crime-investigado-no-local.aspx",
-      "data": "2026-12-24T09:55:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Divulgação não autorizada de imagem íntima é crime mesmo sem nudez total, decide Quinta Turma",
-      "resumo": "Para o colegiado, o conceito de nudez previsto pelo artigo 218-C permite diferentes graus e abrange a divulgação parcial do corpo sem o consentimento da vítima, ainda que não haja a exposição de órgãos genitais.",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24122026-Divulgacao-nao-autorizada-de-imagem-intima-e-crime-mesmo-sem-nudez-total--decide-Quinta-Turma-.aspx",
-      "data": "2026-12-24T09:50:00.000Z"
-    },
-    {
-      "fonte": "STJ",
-      "titulo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
-      "resumo": "Presidente do STJ esclarece alcance de decisão que visa assegurar a continuidade da iluminação pública de SP",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-Presidente-do-STJ-esclarece-alcance-de-decisao-que-visa-assegurar-a-continuidade-da-iluminacao-publica-de-SP.aspx",
-      "data": "2026-12-23T14:40:00.000Z"
     },
     {
       "fonte": "STJ · Informativo de Jurisprudência",
